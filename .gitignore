@@ -10,6 +10,7 @@ venv/
 .ipynb_checkpoints/
 
 # Dataset
+data/
 aircraft_damage_dataset_v1/
 *.tar
 *.zip
@@ -19,6 +20,9 @@ aircraft_damage_dataset_v1/
 *.keras
 *.pt
 *.pth
+
+# Previous Git metadata backup
+notebooks/git_backup/
 
 # Operating system
 .DS_Store
